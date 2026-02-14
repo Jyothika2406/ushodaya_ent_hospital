@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment | Ushodaya ENT Hospital Rajahmundry</title>
+    <meta name="description" content="Book an appointment with expert ENT specialists at Ushodaya ENT Hospital in Rajahmundry. Simple online appointment form.">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Sidebar Overlay -->
+    <div class="sidebar-overlay"></div>
+    
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">
+                    <h1>Ushodaya <span>ENT Hospital</span></h1>
+                </div>
+                <ul class="nav-links">
+                    <div class="sidebar-header">
+                        <h3>Menu</h3>
+                    </div>
+                    <span class="sidebar-close">✕</span>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="appointment.html" class="active">Appointment</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">☰</div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Appointment Hero -->
+        <!-- Appointment Hero with Image -->
+    <section class="page-hero">
+        <div class="page-hero-bg" style="background-image: url('https://images.unsplash.com/photo-1666214280557-f1b5022eb634?ixlib=rb-4.0.3&auto=format&fit=crop&w=1470&q=80');"></div>
+        <div class="container page-hero-content">
+            <h1>Book an Appointment</h1>
+            <p>Schedule your consultation with our expert ENT specialists in Rajahmundry.</p>
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Appointment</span>
+            </div>
+        </div>
+    </section>
+    <!-- Appointment Form -->
+    <section>
+        <div class="container">
+            <div class="appointment-form-container">
+                <h2>Appointment Request Form</h2>
+                <p class="mb-3">Please fill in your details below. Our team will contact you within 24 hours to confirm your appointment.</p>
+                
+                <form id="appointmentForm" class="appointment-form">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="phone">Phone Number *</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="Enter your 10-digit mobile number">
+                        <small>We'll call or WhatsApp you on this number</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required placeholder="Enter your email address">
+                        <small>You will receive appointment confirmation on this email</small>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="age">Age</label>
+                        <input type="number" id="age" name="age" min="1" max="120" placeholder="Enter your age">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="gender">Gender</label>
+                        <select id="gender" name="gender">
+                            <option value="">Select Gender</option>
+                            <option value="male">Male</option>
+                            <option value="female">Female</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="problem">Medical Problem / Concern *</label>
+                        <textarea id="problem" name="problem" required placeholder="Please describe your ear, nose, or throat problem"></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="doctor">Preferred Doctor (Optional)</label>
+                        <select id="doctor" name="doctor">
+                            <option value="">Any Available Doctor</option>
+                            <option value="dr_rajesh">Dr. Rajesh Kumar</option>
+                            <option value="dr_anitha">Dr. Anitha Reddy</option>
+                            <option value="dr_suresh">Dr. Suresh Babu</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="date">Preferred Date</label>
+                        <input type="date" id="date" name="date">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="time">Preferred Time</label>
+                        <select id="time" name="time">
+                            <option value="">Any Time</option>
+                            <option value="morning">Morning (9 AM - 12 PM)</option>
+                            <option value="afternoon">Afternoon (2 PM - 5 PM)</option>
+                            <option value="evening">Evening (5 PM - 7 PM)</option>
+                        </select>
+                    </div>
+                    
+                    <div class="form-group form-submit">
+                        <button type="submit" class="btn" id="submitBtn">
+                            <span id="btnText">Submit Appointment Request</span>
+                            <span id="btnLoader" style="display: none;"><i class="fas fa-spinner fa-spin"></i> Sending...</span>
+                        </button>
+                    </div>
+                    
+                    <!-- Success/Error Message -->
+                    <div id="formMessage" class="form-message" style="display: none;"></div>
+                    
+                    <p class="text-center"><small>By submitting this form, you agree to our <a href="#">Privacy Policy</a> and consent to be contacted by our team.</small></p>
+                </form>
+            </div>
+            
+            <!-- Alternative Contact Methods -->
+            <div class="text-center mt-3">
+                <h3>Other Ways to Book Appointment</h3>
+                <div class="cta-buttons">
+                    <a href="tel:+919876543210" class="btn btn-secondary">
+                        <i class="fas fa-phone"></i> Call: +91 98765 43210
+                    </a>
+                    <a href="https://wa.me/919876543210" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                    </a>
+                    <a href="contact.html" class="btn">
+                        <i class="fas fa-map-marker-alt"></i> Visit Hospital
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Ushodaya ENT Hospital</h3>
+                    <p>Providing expert ENT care in Rajahmundry for over 15 years. We specialize in treating all ear, nose, and throat conditions with compassion and advanced technology.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="appointment.html">Appointment</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                 <div class="footer-section">
+                    <h3>Clinic Hours</h3>
+                    <ul>
+                        <li><strong>Monday - Saturday:</strong> 9:00 AM - 7:00 PM</li>
+                        <li><strong>Sunday:</strong> 9:00 AM - 1:00 PM</li>
+                        <li><strong>Emergency:</strong> 24/7 Available</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-info">
+                        <li>
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Address</h4>
+                                <p>46-15-12, Yerukonda Street, Gandhi Park Colony<br>Rajamahendravaram, Andhra Pradesh 533103</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+91 98765 43210</p>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h4>Email</h4>
+                                <p>info@ushodayaenthospital.com</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 Ushodaya ENT Hospital. All rights reserved. | <a href="#">Privacy Policy</a> | <a href="#">Terms of Service</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
